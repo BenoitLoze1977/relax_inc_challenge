@@ -1,0 +1,32 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "relax_inc_challenge"
+version = "0.0.1"
+description = "Springboard Second Take Home Challenge"
+authors = [
+  { name = "Benoit Loze" },
+]
+license = { file = "LICENSE" }
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
+requires-python = "~=3.10.0"
+
+
+[tool.ruff]
+line-length = 99
+src = ["relax_inc_challenge"]
+include = ["pyproject.toml", "relax_inc_challenge/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["relax_inc_challenge"]
+force-sort-within-sections = true
+
