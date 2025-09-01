@@ -55,4 +55,11 @@ Identification of the factors supporting the adoption classification:
 - `org_id_248`  
 - `org_id_152`  
 - `org_id_381`  
-- `org_id_400`  
+- `org_id_400` 
+
+
+### 5. Future work:  
+Collect more user activity data over time (not just logins) to see if other behaviors predict adoption.  
+Re-check features like email option and marketing drip on a bigger dataset to confirm if they really have little effect.  
+Simplify org_id by grouping small organizations together (instead of 400+ dummies).  
+Try a basic predictive model (like logistic regression) to confirm if the selected features actually improve classification.  
